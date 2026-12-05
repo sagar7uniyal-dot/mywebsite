@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Us | Himalyan Computer Institute, Dehradun</title>
+<meta name="description" content="About Himalyan Computer Institute, Banjarawala Dehradun. Practical computer training in AI, Excel, Tally and Stock Market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10264d;--navy-2:#1b3a73;--orange:#f26b21;--orange-d:#d85a14;--snow:#f5f8fc;--ink:#1c2433;--muted:#5b6578;--line:#dde4ef}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);line-height:1.7;background:#fff}
+h1,h2,h3,h4,.btn,nav a{font-family:'Poppins',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:60px 0}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--navy);line-height:1.25;margin-bottom:12px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+.topbar{background:var(--navy);color:#cfd9ee;font-size:.88rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar .links{display:flex;gap:18px;flex-wrap:wrap}
+.topbar a:hover{color:#fff}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Poppins';font-weight:700;font-size:1.2rem;color:var(--navy)}
+.logo span{color:var(--orange)}
+nav ul{list-style:none;display:flex;gap:6px;align-items:center}
+nav li{position:relative}
+nav a{display:block;padding:10px 14px;font-weight:500;font-size:.95rem;border-radius:6px}
+nav a:hover,nav a.active{color:var(--orange)}
+.sub{position:absolute;top:100%;left:0;min-width:210px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(16,38,77,.12);display:none;padding:6px;flex-direction:column}
+li:hover>.sub,li:focus-within>.sub{display:flex}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:1.1rem;cursor:pointer}
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:11px 22px;border-radius:8px;font-weight:600;border:0;cursor:pointer;font-size:.95rem}
+.btn:hover{background:var(--orange-d)}
+
+.banner{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;padding:56px 0}
+.banner h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2;margin-bottom:10px}
+.banner p{color:#cfd9ee;max-width:600px}
+.crumbs{font-size:.88rem;color:#a9b8d6;margin-bottom:12px}
+.crumbs a:hover{color:#fff}
+
+.story{display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:start}
+.story p{color:var(--muted);margin-bottom:14px;max-width:62ch}
+.facts{background:var(--snow);border:1px solid var(--line);border-radius:14px;padding:26px}
+.facts h3{color:var(--navy);margin-bottom:14px;font-size:1.1rem}
+.facts dl div{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts dl div:last-child{border:0}
+.facts dt{font-weight:600;color:var(--navy);font-size:.9rem}
+.facts dd{color:var(--muted);font-size:.95rem}
+
+.alt{background:var(--snow)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:12px;padding:26px}
+.box h3{color:var(--navy);margin-bottom:8px}
+.box p{color:var(--muted)}
+
+.center{text-align:center}
+.lead{color:var(--muted);max-width:620px;margin:0 auto 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;text-align:left}
+.why{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px}
+.why .ic{font-size:1.8rem;margin-bottom:8px}
+.why h3{color:var(--navy);font-size:1.05rem;margin-bottom:6px}
+.why p{color:var(--muted);font-size:.95rem}
+
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:left}
+.steps li{counter-increment:s;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 24px 24px 24px;position:relative}
+.steps li::before{content:counter(s);display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--orange);color:#fff;font:600 1rem 'Poppins';align-items:center;justify-content:center;margin-bottom:10px}
+.steps h3{color:var(--navy);font-size:1.02rem;margin-bottom:4px}
+.steps p{color:var(--muted);font-size:.94rem}
+
+.cta{background:var(--navy);color:#fff;text-align:center}
+.cta h2{color:#fff}
+.cta p{color:#cfd9ee;margin-bottom:20px}
+
+footer{background:var(--navy);color:#cfd9ee;padding:40px 0 0;border-top:1px solid rgba(255,255,255,.12)}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin-bottom:10px}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:var(--orange)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding:16px 0;font-size:.88rem;text-align:center}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;border-radius:50px;padding:12px 18px;font-weight:600;font-family:'Poppins';box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:30}
+
+@media(max-width:860px){
+  .story,.two,footer .cols{grid-template-columns:1fr}
+  .menu-btn{display:block}
+  nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:10px 20px 18px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .sub{position:static;display:flex;box-shadow:none;border:0;padding:0 0 0 12px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<script>
+/* ====== EDIT THESE DETAILS (use the same values as index.html) ====== */
+const SITE = {
+  phone: "91XXXXXXXXXX",           // WhatsApp number with country code, no + or spaces
+  phoneShow: "+91 XXXXX XXXXX",
+  email: "info@yourdomain.com",
+  address: "Banjarawala, Dehradun, Uttarakhand",
+  timings: "Add your class timings"
+};
+</script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="links">
+      <a id="tPhone" href="#"></a>
+      <a id="tMail" href="#"></a>
+    </div>
+    <div>Admissions open 2026</div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Himalyan <span>Computer Institute</span></a>
+    <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li>
+          <a href="courses.html">Courses ▾</a>
+          <div class="sub">
+            <a href="courses.html#ai-course">AI Course</a>
+            <a href="courses.html#advanced-excel">Advanced Excel</a>
+            <a href="courses.html#tally-prime">Tally Prime</a>
+            <a href="courses.html#stock-market">Stock Market</a>
+            <a href="courses.html#basic-computer">Basic Computer</a>
+          </div>
+        </li>
+        <li><a href="index.html#reviews">Reviews</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a class="btn" href="index.html#demo" style="color:#fff;padding:10px 18px">Free Demo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / About us</div>
+    <h1>About Himalyan Computer Institute</h1>
+    <p>Practical computer training in Dehradun for students, job seekers and business owners.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap story">
+    <div>
+      <h2>Learn skills that get you work</h2>
+      <p>Himalyan Computer Institute in Banjarawala, Dehradun, teaches the computer skills people use at work today: AI tools, Advanced Excel, Tally Prime and the stock market.</p>
+      <p>Our classes focus on practice. You work on real exercises in every session, so you can use what you learn in a job, in your own business or as a freelancer.</p>
+      <p>Replace this text with your institute's own story: when it started, who runs it and what makes it different.</p>
+    </div>
+    <aside class="facts">
+      <h3>Institute details</h3>
+      <dl>
+        <div><dt>Location</dt><dd id="fLoc"></dd></div>
+        <div><dt>Courses</dt><dd>AI, Advanced Excel, Tally Prime, Stock Market, Basic Computer</dd></div>
+        <div><dt>Class timings</dt><dd id="fTime"></dd></div>
+        <div><dt>Phone</dt><dd id="fPh"></dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap two">
+    <div class="box">
+      <h3>Our mission</h3>
+      <p>To give every learner in Dehradun affordable, practical computer education that leads to real work.</p>
+    </div>
+    <div class="box">
+      <h3>Our vision</h3>
+      <p>To be the institute people in Uttarakhand trust for job-ready digital skills.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <h2>Why students choose us</h2>
+    <p class="lead">What you can expect when you join.</p>
+    <div class="grid">
+      <div class="why"><div class="ic">🛠️</div><h3>Practical training</h3><p>Most of each class is hands-on practice, not just theory.</p></div>
+      <div class="why"><div class="ic">👩‍🏫</div><h3>Experienced trainers</h3><p>Trainers explain each topic clearly and help you with doubts.</p></div>
+      <div class="why"><div class="ic">🕒</div><h3>Flexible batches</h3><p>Choose a batch that fits your school, college or work schedule.</p></div>
+      <div class="why"><div class="ic">🎓</div><h3>Certificate</h3><p>Receive a certificate when you complete your course.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap center">
+    <h2>How to join</h2>
+    <p class="lead">Getting started takes three steps.</p>
+    <ol class="steps">
+      <li><h3>Book a free demo</h3><p>Sit in a class and meet the trainer.</p></li>
+      <li><h3>Choose your course</h3><p>Pick the course and batch that suit you.</p></li>
+      <li><h3>Start learning</h3><p>Complete the admission form and begin your classes.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Visit us or book a free demo</h2>
+    <p>Come to our institute in Banjarawala or send us a message on WhatsApp.</p>
+    <a class="btn" href="index.html#demo">Book free demo</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap cols">
+    <div>
+      <h4>Himalyan Computer Institute</h4>
+      <p id="fAddr"></p>
+      <p id="fPhone" style="margin-top:8px"></p>
+      <p id="fMail"></p>
+    </div>
+    <div>
+      <h4>Courses</h4>
+      <a href="courses.html#ai-course">AI Course</a>
+      <a href="courses.html#advanced-excel">Advanced Excel</a>
+      <a href="courses.html#tally-prime">Tally Prime</a>
+      <a href="courses.html#stock-market">Stock Market</a>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <a href="about.html">About</a>
+      <a href="index.html#reviews">Reviews</a>
+      <a href="index.html#demo">Free demo</a>
+    </div>
+  </div>
+  <div class="copy">© 2026 Himalyan Computer Institute. All rights reserved.</div>
+</footer>
+
+<a class="wa" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const $ = id => document.getElementById(id);
+const tel = "tel:+" + SITE.phone;
+$("tPhone").href = tel; $("tPhone").textContent = "📞 " + SITE.phoneShow;
+$("tMail").href = "mailto:" + SITE.email; $("tMail").textContent = "✉️ " + SITE.email;
+$("fLoc").textContent = SITE.address;
+$("fTime").textContent = SITE.timings;
+$("fPh").textContent = SITE.phoneShow;
+$("fAddr").textContent = SITE.address;
+$("fPhone").textContent = "Phone: " + SITE.phoneShow;
+$("fMail").textContent = "Email: " + SITE.email;
+$("waBtn").href = "https://wa.me/" + SITE.phone;
+$("menuBtn").onclick = () => $("menu").classList.toggle("open");
+</script>
+</body>
+</html>

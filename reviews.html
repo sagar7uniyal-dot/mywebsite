@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Reviews | Himalyan Computer Institute, Dehradun</title>
+<meta name="description" content="Read what students say about Himalyan Computer Institute, Banjarawala Dehradun.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#10264d;--navy-2:#1b3a73;--orange:#f26b21;--orange-d:#d85a14;--snow:#f5f8fc;--ink:#1c2433;--muted:#5b6578;--line:#dde4ef;--star:#f5a623}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+h1,h2,h3,h4,.btn,nav a{font-family:'Poppins',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--navy);margin-bottom:12px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+
+.topbar{background:var(--navy);color:#cfd9ee;font-size:.88rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar .links{display:flex;gap:18px;flex-wrap:wrap}
+.topbar a:hover{color:#fff}
+
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Poppins';font-weight:700;font-size:1.2rem;color:var(--navy)}
+.logo span{color:var(--orange)}
+nav ul{list-style:none;display:flex;gap:6px;align-items:center}
+nav li{position:relative}
+nav a{display:block;padding:10px 14px;font-weight:500;font-size:.95rem;border-radius:6px}
+nav a:hover,nav a.active{color:var(--orange)}
+.sub{position:absolute;top:100%;left:0;min-width:210px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 30px rgba(16,38,77,.12);display:none;padding:6px;flex-direction:column}
+li:hover>.sub,li:focus-within>.sub{display:flex}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:1.1rem;cursor:pointer}
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:12px 22px;border-radius:8px;font-weight:600;border:0;cursor:pointer;font-size:.95rem}
+.btn:hover{background:var(--orange-d)}
+.btn.line{background:#fff;color:var(--orange);border:2px solid var(--orange)}
+.btn.line:hover{background:var(--orange);color:#fff}
+
+.banner{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;padding:56px 0}
+.banner h1{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.2;margin-bottom:10px}
+.banner p{color:#cfd9ee;max-width:600px}
+.crumbs{font-size:.88rem;color:#a9b8d6;margin-bottom:12px}
+.crumbs a:hover{color:#fff}
+
+.summary{display:flex;align-items:center;gap:28px;flex-wrap:wrap;background:var(--snow);border:1px solid var(--line);border-radius:14px;padding:24px 28px;margin-bottom:28px}
+.score{font:700 3rem 'Poppins';color:var(--navy);line-height:1}
+.summary .stars{color:var(--star);font-size:1.3rem;letter-spacing:2px}
+.summary small{color:var(--muted)}
+.bars{flex:1;min-width:220px}
+.bar{display:flex;align-items:center;gap:10px;font-size:.85rem;color:var(--muted);margin:3px 0}
+.bar .track{flex:1;height:8px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar .fill{height:100%;background:var(--star)}
+.summary .actions{display:flex;gap:10px;flex-wrap:wrap}
+
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:50px;padding:8px 18px;font:600 .9rem 'Poppins';cursor:pointer;color:var(--navy)}
+.chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column}
+.rev .stars{color:var(--star);letter-spacing:2px;margin-bottom:8px}
+.rev p{font-size:.97rem;margin-bottom:14px}
+.who{display:flex;align-items:center;gap:10px;margin-top:auto}
+.av{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font:600 1rem 'Poppins'}
+.who strong{color:var(--navy);font-size:.94rem;display:block;line-height:1.2}
+.who span{font-size:.84rem;color:var(--muted)}
+.note{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:10px;padding:12px 16px;font-size:.9rem;margin-bottom:24px}
+
+.cta{background:var(--snow);text-align:center}
+.cta p{color:var(--muted);margin-bottom:20px}
+
+footer{background:var(--navy);color:#cfd9ee;padding:40px 0 0}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;margin-bottom:10px}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:var(--orange)}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding:16px 0;font-size:.88rem;text-align:center}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;border-radius:50px;padding:12px 18px;font-weight:600;font-family:'Poppins';box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:30}
+
+@media(max-width:860px){
+  .menu-btn{display:block}
+  nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:10px 20px 18px;border-bottom:1px solid var(--line)}
+  nav ul.open{display:flex}
+  .sub{position:static;display:flex;box-shadow:none;border:0;padding:0 0 0 12px}
+  footer .cols{grid-template-columns:1fr}
+  .list{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<script>
+/* ====== EDIT THESE DETAILS (use the same values as your other pages) ====== */
+const SITE = {
+  phone: "91XXXXXXXXXX",           // WhatsApp number with country code, no + or spaces
+  phoneShow: "+91 XXXXX XXXXX",
+  email: "info@yourdomain.com",
+  address: "Banjarawala, Dehradun, Uttarakhand",
+  googleReviewUrl: ""              // paste your Google review link here (Google Business Profile > Get more reviews)
+};
+
+/* Replace these SAMPLE reviews with real student reviews.
+   Set SHOW_SAMPLE_NOTICE to false once you have added real ones. */
+const SHOW_SAMPLE_NOTICE = true;
+const REVIEWS = [
+  { name:"Student name", course:"AI Course",      rating:5, text:"Sample review: the trainers explain every topic clearly and the practical classes helped me a lot." },
+  { name:"Student name", course:"Advanced Excel", rating:5, text:"Sample review: the Excel classes were very useful for my job. I now build reports on my own." },
+  { name:"Student name", course:"Tally Prime",    rating:4, text:"Sample review: good teaching and a supportive environment. Tally entries became easy to understand." },
+  { name:"Student name", course:"Stock Market",   rating:5, text:"Sample review: clear explanations and practical sessions made the stock market easy to start with." },
+  { name:"Student name", course:"Basic Computer", rating:5, text:"Sample review: I started from zero and can now use Word, Excel and the internet with confidence." },
+  { name:"Student name", course:"AI Course",      rating:4, text:"Sample review: very practical. I use the AI tools from class in my daily work." }
+];
+</script>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="links">
+      <a id="tPhone" href="#"></a>
+      <a id="tMail" href="#"></a>
+    </div>
+    <div>Admissions open 2026</div>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">Himalyan <span>Computer Institute</span></a>
+    <button class="menu-btn" aria-label="Open menu" id="menuBtn">☰</button>
+    <nav>
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li>
+          <a href="courses.html">Courses ▾</a>
+          <div class="sub">
+            <a href="courses.html#ai-course">AI Course</a>
+            <a href="courses.html#advanced-excel">Advanced Excel</a>
+            <a href="courses.html#tally-prime">Tally Prime</a>
+            <a href="courses.html#stock-market">Stock Market</a>
+            <a href="courses.html#basic-computer">Basic Computer</a>
+          </div>
+        </li>
+        <li><a href="reviews.html" class="active">Reviews</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn" href="index.html#demo" style="color:#fff;padding:10px 18px">Free Demo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Home</a> / Reviews</div>
+    <h1>Student reviews</h1>
+    <p>See what our students say about learning at Himalyan Computer Institute.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="note" id="note" hidden>These are sample reviews. Replace them with real student reviews in the REVIEWS list before you publish.</div>
+
+    <div class="summary">
+      <div>
+        <div class="score" id="avg">0</div>
+        <div class="stars" id="avgStars"></div>
+        <small id="count"></small>
+      </div>
+      <div class="bars" id="bars"></div>
+      <div class="actions">
+        <a class="btn" id="gBtn" href="#" target="_blank" rel="noopener">Write a Google review</a>
+      </div>
+    </div>
+
+    <div class="chips" id="chips"></div>
+    <div class="list" id="list"></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Join our next batch</h2>
+    <p>Book a free demo class and see how we teach.</p>
+    <a class="btn" href="index.html#demo">Book free demo</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <h4>Himalyan Computer Institute</h4>
+      <p id="fAddr"></p>
+      <p id="fPhone" style="margin-top:8px"></p>
+      <p id="fMail"></p>
+    </div>
+    <div>
+      <h4>Courses</h4>
+      <a href="courses.html#ai-course">AI Course</a>
+      <a href="courses.html#advanced-excel">Advanced Excel</a>
+      <a href="courses.html#tally-prime">Tally Prime</a>
+      <a href="courses.html#stock-market">Stock Market</a>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <a href="about.html">About</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="copy">© 2026 Himalyan Computer Institute. All rights reserved.</div>
+</footer>
+
+<a class="wa" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+const $ = id => document.getElementById(id);
+const tel = "tel:+" + SITE.phone;
+$("tPhone").href = tel; $("tPhone").textContent = "📞 " + SITE.phoneShow;
+$("tMail").href = "mailto:" + SITE.email; $("tMail").textContent = "✉️ " + SITE.email;
+$("fAddr").textContent = SITE.address;
+$("fPhone").textContent = "Phone: " + SITE.phoneShow;
+$("fMail").textContent = "Email: " + SITE.email;
+$("waBtn").href = "https://wa.me/" + SITE.phone;
+$("menuBtn").onclick = () => $("menu").classList.toggle("open");
+$("note").hidden = !SHOW_SAMPLE_NOTICE;
+
+// Google review button: uses your link if set, otherwise WhatsApp
+$("gBtn").href = SITE.googleReviewUrl || ("https://wa.me/" + SITE.phone + "?text=" + encodeURIComponent("Hello, I want to share my review of Himalyan Computer Institute."));
+if(!SITE.googleReviewUrl) $("gBtn").textContent = "Share your review";
+
+const stars = n => "★".repeat(n) + "☆".repeat(5 - n);
+const esc = s => s.replace(/[&<>"]/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+
+// summary from the REVIEWS list
+const total = REVIEWS.length;
+const avg = total ? REVIEWS.reduce((a, r) => a + r.rating, 0) / total : 0;
+$("avg").textContent = avg.toFixed(1);
+$("avgStars").textContent = stars(Math.round(avg));
+$("count").textContent = "Based on " + total + " review" + (total === 1 ? "" : "s");
+$("bars").innerHTML = [5,4,3,2,1].map(n => {
+  const c = REVIEWS.filter(r => r.rating === n).length;
+  const pct = total ? Math.round(c / total * 100) : 0;
+  return `<div class="bar"><span>${n}★</span><div class="track"><div class="fill" style="width:${pct}%"></div></div><span>${c}</span></div>`;
+}).join("");
+
+// course filter
+const cats = ["All", ...new Set(REVIEWS.map(r => r.course))];
+let active = "All";
+function drawChips(){
+  $("chips").innerHTML = "";
+  cats.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = c;
+    b.setAttribute("aria-pressed", c === active);
+    b.onclick = () => { active = c; drawChips(); drawList(); };
+    $("chips").appendChild(b);
+  });
+}
+function drawList(){
+  $("list").innerHTML = REVIEWS.filter(r => active === "All" || r.course === active).map(r => `
+    <article class="rev">
+      <div class="stars" aria-label="${r.rating} out of 5 stars">${stars(r.rating)}</div>
+      <p>${esc(r.text)}</p>
+      <div class="who">
+        <div class="av">${esc(r.name.charAt(0).toUpperCase())}</div>
+        <div><strong>${esc(r.name)}</strong><span>${esc(r.course)}</span></div>
+      </div>
+    </article>`).join("");
+}
+drawChips(); drawList();
+</script>
+</body>
+</html>
